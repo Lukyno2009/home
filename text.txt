@@ -1,1 +1,5 @@
 Testovaci prukaz jede naplno
+1
+2
+3
+4
